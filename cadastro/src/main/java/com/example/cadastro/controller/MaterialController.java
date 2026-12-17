@@ -3,6 +3,7 @@ package com.example.cadastro.controller;
 import com.example.cadastro.entity.Material;
 import com.example.cadastro.service.MaterialService;
 import io.swagger.v3.oas.annotations.Operation;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -26,6 +27,14 @@ public class MaterialController {
     @GetMapping
     public List<Material> listar() {
         return service.listarTodos();
+    }
+
+    @Operation(summary ="Atualizar material (ex.: marcar como comprado ou instalado)")
+    @PutMapping("/{id}")
+    public ResponseEntity<Material> atualizar(@PathVariable Long id, @RequestBody Material material) {
+        return service.atualizar(id, material)
+                .map(ResponseEntity::ok)
+                .orElse(ResponseEntity.notFound().build());
     }
 
     @Operation(summary ="Delata Material pelo ID")

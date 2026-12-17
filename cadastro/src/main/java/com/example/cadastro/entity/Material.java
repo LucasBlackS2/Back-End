@@ -32,6 +32,8 @@ public class Material {
 
     private Boolean instalado;
 
+    private Boolean comprado;
+
     public Long getId() {
         return id;
     }
@@ -94,5 +96,13 @@ public class Material {
 
     public void setInstalado(Boolean instalado) {
         this.instalado = instalado;
+    }
+
+    public Boolean getComprado() {
+        return comprado;
+    }
+
+    public void setComprado(Boolean comprado) {
+        this.comprado = comprado;
     }
 }
