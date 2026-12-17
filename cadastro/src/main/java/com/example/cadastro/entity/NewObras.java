@@ -49,6 +49,13 @@ import java.util.Set;
         @Column(nullable = false, length = 50)
         private tipoProjeto tipo ;
 
+        // Códigos que o arquiteto repassa para o mestre de obras e para o cliente entrarem na obra.
+        @Column(length = 10, unique = true)
+        private String codigoMestre;
+
+        @Column(length = 10, unique = true)
+        private String codigoCliente;
+
         public NewObras(){
 
         }
@@ -99,6 +106,20 @@ import java.util.Set;
         public void setTipoProjeto( tipoProjeto  tipoProjeto) {
             this.tipo = tipoProjeto;
         }
+    
+        public String getCodigoMestre() {
+            return codigoMestre;
+        }
+
+        public void setCodigoMestre(String codigoMestre) {
+            this.codigoMestre = codigoMestre;
+        }
+
+        public String getCodigoCliente() {
+            return codigoCliente;
+        }
+
+        public void setCodigoCliente(String codigoCliente) {
+            this.codigoCliente = codigoCliente;
+        }
     }
-
-
