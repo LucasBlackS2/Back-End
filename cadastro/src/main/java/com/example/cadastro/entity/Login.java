@@ -1,5 +1,6 @@
 package com.example.cadastro.entity;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.persistence.*;
 
 @Entity
@@ -19,6 +20,7 @@ public class Login {
     @Column(nullable = false, unique = true, length = 200)
     private String email;
 
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
     @Column(nullable = false, length = 120)
     private String senha;
 
