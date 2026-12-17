@@ -34,6 +34,9 @@ public class Material {
 
     private Boolean comprado;
 
+    // Quanto do material já foi usado na obra (planilha de materiais usados).
+    private Double quantidadeUsada;
+
     public Long getId() {
         return id;
     }
@@ -104,5 +107,13 @@ public class Material {
 
     public void setComprado(Boolean comprado) {
         this.comprado = comprado;
+    }
+
+    public Double getQuantidadeUsada() {
+        return quantidadeUsada;
+    }
+
+    public void setQuantidadeUsada(Double quantidadeUsada) {
+        this.quantidadeUsada = quantidadeUsada;
     }
 }

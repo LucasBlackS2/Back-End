@@ -34,6 +34,7 @@ public class MaterialService {
             if (dados.getPrecoUnitario() != null) material.setPrecoUnitario(dados.getPrecoUnitario());
             if (dados.getComprado() != null) material.setComprado(dados.getComprado());
             if (dados.getInstalado() != null) material.setInstalado(dados.getInstalado());
+            if (dados.getQuantidadeUsada() != null) material.setQuantidadeUsada(dados.getQuantidadeUsada());
             return repository.save(material);
         });
     }
