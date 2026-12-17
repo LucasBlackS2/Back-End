@@ -40,7 +40,7 @@ import java.util.Set;
         @Column(nullable = false, length = 200)
         private String nome;
 
-        @Column(nullable = false, unique = true, length = 200)
+        @Column(nullable = false)
         private int metragem;
 
         @Column(nullable = false, length = 120)
