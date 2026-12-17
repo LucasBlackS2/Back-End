@@ -42,7 +42,9 @@ public class LoginController {
                     if (login.getSenha().equals(request.getSenha())) {
                         return ResponseEntity.ok(Map.of(
                                 "success", true,
-                                "message", "Login realizado com sucesso!"
+                                "message", "Login realizado com sucesso!",
+                                "id", login.getId(),
+                                "nome", login.getNome()
                         ));
                     }
 
